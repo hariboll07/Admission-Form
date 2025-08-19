@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admission Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div id="headpart">
+          <img
+            id="imgstyle"
+            src="logo.jpg"
+            alt=""
+            height="150px"
+            width="150px"
+            style="border-radius: 25px"
+          />
+          <div id="fortext">
+            <h1>CHAMPIONS ACADEMY</h1>
+            <p>Another way for Education</p>
+            <h2>Educational & IT Training Center</h2>
+            <p><b>Admission Form</b></p>
+          </div>
+        </div>
+      </header>
+      <section>
+        <div id="form-box">
+          <form action="mailto:haribolla123456@gmail.com" method="post">
+            <label for="fname">FirstName:</label>
+            <input
+              type="text"
+              name="fname"
+              id="fname"
+              placeholder="Enter your Name"
+              required
+            />
+            <br />
+            <label for="mail">Email:</label>
+            <input
+              type="email"
+              name="mail"
+              id="mail"
+              placeholder="Enter your Email"
+              required
+            />
+            <br />
+            <label for="phnum">PhoneNumber:</label>
+            <input
+              type="tel"
+              name="phnum"
+              id="phnum"
+              placeholder="Enter your Phonenumber"
+              required
+            />
+            <br />
+            <label>Gender:</label><br />
+            <input type="radio" name="Gender" id="male" value="male" required />
+            <label for="male">Male</label><br />
+            <input
+              type="radio"
+              name="Gender"
+              id="female"
+              value="female"
+              required
+            />
+            <label for="female">Female</label><br />
+            <input
+              type="radio"
+              name="Gender"
+              id="other"
+              value="other"
+              required
+            />
+            <label for="other">Other</label>
+            <br />
+            <br />
+            <label for="address">Address:</label>
+            <input
+              type="text"
+              name="address"
+              id="address"
+              placeholder="Enter your Address"
+              required
+            />
+            <br />
+            <label for="dob">Date Of Birth:</label>
+            <input type="date" name="dob" id="dob" required /><br />
+            <label for="graduation">Graduation Degree:</label>
+            <input
+              type="text"
+              id="graduation"
+              name="graduation"
+              placeholder="e.g., B.Tech, B.Sc, B.Com"
+              required
+            />
+            <br />
+            <label for="stream">Stream:</label>
+            <input
+              type="text"
+              name="stream"
+              id="stream"
+              placeholder="Enter your Stream in Graduation"
+              required
+            />
+            <br />
+            <label for="doc">Graduated Date:(if you are completed)</label>
+            <input type="date" name="doc" id="doc" required />
+            <br />
+            <label for="course">Skills:</label><br />
+            <input type="checkbox" name="course" id="java" />
+            <label for="java">Java</label><br />
+            <input type="checkbox" name="course" id="python" />
+            <label for="python">Python</label><br />
+            <input type="checkbox" name="course" id="react" />
+            <label for="react">React.js</label><br />
+            <input type="checkbox" name="course" id="node" />
+            <label for="node">Node.js</label><br />
+            <br />
+            <label for="cert">Certificates:</label>
+            <input type="file" name="cert" id="cert" /><br />
+            <br />
+            <input type="submit" value="Submit" id="sub" />
+            <input type="reset" value="Reset" id="res" />
+          </form>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
